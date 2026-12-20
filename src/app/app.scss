@@ -662,10 +662,13 @@ footer{
         }
       }
     }
+    .table-responsive{
+    }
     ul{
       border-top: 1px solid $Dusty-Rose;
       column-gap: 10px;
       @include respond(350){
+        margin: auto;
         width: max-content;
       }
       @include respond(850){
