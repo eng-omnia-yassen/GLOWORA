@@ -264,8 +264,8 @@ export class App {
   }
 
   prevProduct(){
-    this.currentIndex=(--this.currentIndex + this.productArray.length) % this.allProducts.length;
-    this.selectedProduct=this.allProducts[this.currentIndex];
+    this.currentIndex=(--this.currentIndex + this.productArray.length) % this.productArray.length;
+    this.selectedProduct=this.productArray[this.currentIndex];
   }
 
   changeProduct(index:number){
