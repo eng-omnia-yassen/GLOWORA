@@ -469,21 +469,37 @@ footer{
   opacity: 0;
   transition-duration: .5s;
   &.active{
-    display: block;
+    @include flex(center,center);
+  }
+  @include respond(350){
+    &.active{
+      display: block;
+    }
+  }
+  @include respond(1050){
+    &.active{
+      display: flex;
+    }
   }
   &.show{
     opacity: 1;
   }
   background-color: rgba(53, 27, 40,.5);
   .body{
-    margin: 100px auto;
+
     position: relative;
     border-radius: 20px;
     background-color: #FFF8F2;
     width: 850px;
     @include respond(350){
       width: 320px;
+      margin: 50px auto;
+
     }
+    @include respond(1050){
+      margin: 0;
+    }
+
     @include respond(650){
       width: 550px;
     }
@@ -561,7 +577,9 @@ footer{
         }
       }
     }
-
+    img{
+      height: 450px;
+    }
     .row{
       row-gap: 10px;
       .item{
